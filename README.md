@@ -5,7 +5,7 @@
 ## 🛠 语言与技术栈
 - JavaScript / HTML / CSS
 - Python、Go
-- 表格脚本（VBA 类）
+- WPS 多维表、JSA、VBA 等表格脚本
 - 小程序前端、网页应用
 - 桌面端 / 跨端工具与自动化脚本
 
